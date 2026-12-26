@@ -1,0 +1,32 @@
+campus,vlan,zone_name,zone_code,subnet,who_or_what,main_policy
+Kampala,10,Administration,ADMIN,10.1.10.0/24,"Registry, finance, HR PCs",Web apps; no direct server admin
+Kampala,20,Staff,STAFF,10.1.20.0/24,Lecturers and staff,"Web apps, Internet"
+Kampala,30,Students,STUDENT,10.1.30.0/24,Student devices (BYOD),"E-learning, Internet only"
+Kampala,40,Computer labs,LAB,10.1.40.0/24,Teaching laboratories,"Web apps, filtered Internet"
+Kampala,50,Research labs,RESEARCH,10.1.50.0/24,Research centres,"Web apps, Internet"
+Kampala,60,Servers,SERVERS,10.1.60.0/24,"Directory, RADIUS, e-learning, records, databases, log server",Inbound web only; outbound updates
+Kampala,65,DMZ,DMZ,10.1.65.0/24,"Public website, mail gateway, DNS resolver",Internet inbound; database only inward
+Kampala,70,Guest,GUEST,10.1.70.0/24,Visitor devices,Internet only; isolated
+Kampala,80,Management,MGMT,10.1.80.0/24,"Jump host, admin PCs, device management",Reaches all zones for administration; unreachable by others
+Kampala,90,Quarantine,QUARANTINE,10.1.90.0/24,Non-compliant or infected devices,Remediation portal and DNS only
+Mbale,10,Administration,ADMIN,10.2.10.0/24,"Registry, finance, HR PCs",Web apps; no direct server admin
+Mbale,20,Staff,STAFF,10.2.20.0/24,Lecturers and staff,"Web apps, Internet"
+Mbale,30,Students,STUDENT,10.2.30.0/24,Student devices (BYOD),"E-learning, Internet only"
+Mbale,40,Computer labs,LAB,10.2.40.0/24,Teaching laboratories,"Web apps, filtered Internet"
+Mbale,50,Research labs,RESEARCH,10.2.50.0/24,Research centres,"Web apps, Internet"
+Mbale,60,Servers,SERVERS,10.2.60.0/24,"Directory, RADIUS, e-learning, records, databases, log server",Inbound web only; outbound updates
+Mbale,65,DMZ,DMZ,10.2.65.0/24,"Public website, mail gateway, DNS resolver",Internet inbound; database only inward
+Mbale,70,Guest,GUEST,10.2.70.0/24,Visitor devices,Internet only; isolated
+Mbale,80,Management,MGMT,10.2.80.0/24,"Jump host, admin PCs, device management",Reaches all zones for administration; unreachable by others
+Mbale,90,Quarantine,QUARANTINE,10.2.90.0/24,Non-compliant or infected devices,Remediation portal and DNS only
+Gulu,10,Administration,ADMIN,10.3.10.0/24,"Registry, finance, HR PCs",Web apps; no direct server admin
+Gulu,20,Staff,STAFF,10.3.20.0/24,Lecturers and staff,"Web apps, Internet"
+Gulu,30,Students,STUDENT,10.3.30.0/24,Student devices (BYOD),"E-learning, Internet only"
+Gulu,40,Computer labs,LAB,10.3.40.0/24,Teaching laboratories,"Web apps, filtered Internet"
+Gulu,50,Research labs,RESEARCH,10.3.50.0/24,Research centres,"Web apps, Internet"
+Gulu,60,Servers,SERVERS,10.3.60.0/24,"Directory, RADIUS, e-learning, records, databases, log server",Inbound web only; outbound updates
+Gulu,65,DMZ,DMZ,10.3.65.0/24,"Public website, mail gateway, DNS resolver",Internet inbound; database only inward
+Gulu,70,Guest,GUEST,10.3.70.0/24,Visitor devices,Internet only; isolated
+Gulu,80,Management,MGMT,10.3.80.0/24,"Jump host, admin PCs, device management",Reaches all zones for administration; unreachable by others
+Gulu,90,Quarantine,QUARANTINE,10.3.90.0/24,Non-compliant or infected devices,Remediation portal and DNS only
+All (remote),VPN,Remote users,VPN_USERS,10.9.0.0/24,Remote-access VPN clients,Web apps only

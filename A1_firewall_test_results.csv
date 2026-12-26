@@ -1,0 +1,28 @@
+no,test,source,destination,protocol,port,result,rule,expected,status
+1,Kampala student -> e-learning server (HTTPS),10.1.30.55,10.1.60.10,tcp,443,ALLOW,R11,ALLOW,PASS
+2,Student -> server SSH,10.1.30.55,10.1.60.10,tcp,22,DENY,DEFAULT,DENY,PASS
+3,Student -> admin PC remote desktop,10.1.30.55,10.1.10.20,tcp,3389,DENY,DEFAULT,DENY,PASS
+4,Mbale student -> Kampala server (over VPN),10.2.30.14,10.1.60.10,tcp,443,ALLOW,R11,ALLOW,PASS
+5,Staff -> records server (HTTPS),10.1.20.7,10.1.60.12,tcp,443,ALLOW,R11,ALLOW,PASS
+6,Staff -> switch management SSH,10.1.20.7,10.1.80.5,tcp,22,DENY,R02,DENY,PASS
+7,Jump host (MGMT) -> server SSH,10.1.80.10,10.1.60.10,tcp,22,ALLOW,R01,ALLOW,PASS
+8,Guest -> Internet web,10.1.70.40,8.8.8.8,tcp,443,ALLOW,R06,ALLOW,PASS
+9,Guest -> internal server,10.1.70.40,10.1.60.10,tcp,443,DENY,R08,DENY,PASS
+10,Gulu guest -> Kampala server,10.3.70.8,10.1.60.10,tcp,443,DENY,R08,DENY,PASS
+11,Internet -> public website (DMZ),203.0.113.9,10.1.65.10,tcp,443,ALLOW,R13,ALLOW,PASS
+12,Internet -> internal server,203.0.113.9,10.1.60.10,tcp,443,DENY,DEFAULT,DENY,PASS
+13,Internet -> staff PC file sharing,203.0.113.9,10.1.20.7,tcp,445,DENY,DEFAULT,DENY,PASS
+14,DMZ web server -> database,10.1.65.10,10.1.60.20,tcp,3306,ALLOW,R14,ALLOW,PASS
+15,DMZ web server -> admin PC (lateral move),10.1.65.10,10.1.10.5,tcp,445,DENY,DEFAULT,DENY,PASS
+16,Quarantined PC -> remediation portal,10.1.90.30,10.1.65.50,tcp,443,ALLOW,R03,ALLOW,PASS
+17,Quarantined PC -> Internet,10.1.90.30,8.8.8.8,tcp,443,DENY,R05,DENY,PASS
+18,Quarantined PC -> server,10.1.90.30,10.1.60.10,tcp,443,DENY,R05,DENY,PASS
+19,Remote VPN user -> web application,10.9.0.15,10.1.60.10,tcp,443,ALLOW,R18,ALLOW,PASS
+20,Remote VPN user -> staff PC remote desktop,10.9.0.15,10.1.20.7,tcp,3389,DENY,DEFAULT,DENY,PASS
+21,Research -> Internet web,10.1.50.9,1.1.1.1,tcp,443,ALLOW,R12,ALLOW,PASS
+22,Lab PC -> Internet file-sharing port,10.1.40.12,198.51.100.7,tcp,6881,DENY,DEFAULT,DENY,PASS
+23,Server -> Internet HTTPS updates,10.1.60.10,198.51.100.20,tcp,443,ALLOW,R17,ALLOW,PASS
+24,Server -> Internet mail (spam relay),10.1.60.10,198.51.100.25,tcp,25,DENY,DEFAULT,DENY,PASS
+25,Student -> internal DNS resolver,10.1.30.55,10.1.65.53,udp,53,ALLOW,R09,ALLOW,PASS
+26,Student -> outside DNS directly,10.1.30.55,8.8.8.8,udp,53,DENY,DEFAULT,DENY,PASS
+27,Unplanned address 10.7.1.5 -> server,10.7.1.5,10.1.60.10,tcp,443,DENY,DEFAULT,DENY,PASS
